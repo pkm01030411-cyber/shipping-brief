@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "timesca:0b7f4ecffe",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/world-taekwondo-grand-prix-final-five-champions-crowned-in-astana/",
+      "title": "World Taekwondo Grand Prix Final: Five Champions Crowned in Astana",
+      "description": "Athletes from Brazil, South Korea, Spain, Iran, and Belgium claimed gold on Saturday at the 2026 World Taekwondo Grand Prix",
+      "category": "Uzbekistan Features",
+      "published": "2026-11-29T02:35:23+09:00"
+    },
+    {
+      "id": "timesca:21d48035b6",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/from-16th-seed-to-silver-kazakhstans-batyrkhan-toleugali-shines-in-astana/",
+      "title": "From 16th Seed to Silver: Kazakhstan’s Batyrkhan Toleugali Shines in Astana",
+      "description": "Few would have predicted that Batyrkhan Toleugali would be fighting for gold at the World Taekwondo Grand Prix Final in",
+      "category": "Kazakhstan Featurees",
+      "published": "2026-11-29T02:26:16+09:00"
+    },
+    {
+      "id": "portnews:ed063c8793",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400240/",
+      "title": "КТК отгрузил десятитысячный танкер с начала работы терминала",
+      "description": "",
+      "category": "нефтегазовый рынок",
+      "published": "2026-11-29T00:26:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-11-29T10:14:17+09:00"
+}
