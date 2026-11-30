@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "timesca:f0363624f1",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/world-taekwondo-grand-prix-final-concludes-in-astana-with-seven-nations-claiming-gold/",
+      "title": "World Taekwondo Grand Prix Final Concludes in Astana with Seven Nations Claiming Gold",
+      "description": "The 2026 World Taekwondo Grand Prix Final concluded in Astana on November 29, with seven nations sharing eight titles over",
+      "category": "Life & Culture",
+      "published": "2026-11-30T05:08:33+09:00"
+    },
+    {
+      "id": "timesca:f2121b3c92",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/iran-hungary-and-great-britain-claim-final-titles-at-astana-taekwondo-grand-prix/",
+      "title": "Iran, Hungary and Great Britain Claim Final Titles at Astana Taekwondo Grand Prix",
+      "description": "The 2026 World Taekwondo Grand Prix Final concluded in Astana on Sunday with gold medals for Iran, Hungary, and Great",
+      "category": "Life & Culture",
+      "published": "2026-11-30T04:56:04+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-11-30T09:44:05+09:00"
+}
