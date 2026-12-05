@@ -2,6 +2,25 @@
   "date": "2026-12-04",
   "articles": [
     {
+      "id": "ksg:148663",
+      "source": "ksg",
+      "source_name": "코리아쉬핑가제트",
+      "title": "부산항만공사, 스마트항만 국제 기술혁신포럼 개최",
+      "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148663",
+      "published": "2026-12-04T17:58:00+09:00",
+      "category": "항만",
+      "subtitle": "피지컬 AI 기반 진해신항 장비제어시스템 공개",
+      "author": "박한솔 기자 hsolpark@ksg.co.kr",
+      "body": "",
+      "summary": "",
+      "why": "",
+      "insight": "",
+      "terms": [],
+      "tags": [],
+      "relevance": 0,
+      "geo": {}
+    },
+    {
       "id": "ksg:148659",
       "source": "ksg",
       "source_name": "코리아쉬핑가제트",
@@ -118,5 +137,5 @@
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-04T17:34:58+09:00"
+  "collected_at": "2026-12-05T09:08:55+09:00"
 }
