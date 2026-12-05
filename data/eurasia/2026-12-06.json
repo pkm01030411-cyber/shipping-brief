@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:a2fe22ceff",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+      "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+      "description": "Peskov was speaking after a purported transcript surfaced this week of an alleged conversation between the leaders of Britain and France discussing the need to keep the war going.",
+      "category": "Latest Articles",
+      "published": "2026-12-06T00:15:02+09:00"
+    },
+    {
+      "id": "portnews:466d43b0ba",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400561/",
+      "title": "Владимир Путин: пока другие строят планы освоения Арктики, Россия это делает",
+      "description": "",
+      "category": "судостроение",
+      "published": "2026-12-06T01:14:00+09:00"
+    },
+    {
+      "id": "portnews:882d3c421c",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400560/",
+      "title": "ОСК планирует ежегодно строить десятки судов для Арктики",
+      "description": "",
+      "category": "судостроение",
+      "published": "2026-12-06T00:05:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-06T08:27:16+09:00"
+}
