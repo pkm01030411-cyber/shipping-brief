@@ -299,9 +299,20 @@
       "description": "",
       "category": "судоходство",
       "published": "2026-12-05T00:03:00+09:00"
+    },
+    {
+      "id": "meduza:f52e03ed06",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/05/ralph-siegel-the-german-composer-who-wrote-moskau-died-at-81",
+      "title": "Ralph Siegel, the German composer who wrote “Moskau,” died at 81",
+      "description": "Ralph Siegel, a German composer and music producer, died in Munich at age 81, his family said.",
+      "category": "",
+      "published": "2026-12-05T09:25:11+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-05T09:09:23+09:00"
+  "collected_at": "2026-12-05T17:22:34+09:00"
 }
