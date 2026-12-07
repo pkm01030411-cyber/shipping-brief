@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:342d398481",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/06/u-s-registered-government-plane-leaves-moscow-after-brief-stop-a812462",
+      "title": "U.S.-Registered Government Plane Leaves Moscow After Brief Stop",
+      "description": "The plane, operated by the U.S. Department of Justice, landed at the capital's Vnukovo Airport. It had taken off from the Latvian capital Riga.",
+      "category": "Latest Articles",
+      "published": "2026-12-07T03:50:41+09:00"
+    },
+    {
+      "id": "timesca:55a49aff60",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/beyond-the-signing-ceremony-tca-launches-u-s-central-asia-deal-tracker/",
+      "title": "Beyond the Signing Ceremony: TCA Launches U.S.–Central Asia Deal Tracker",
+      "description": "",
+      "category": "Lead Story",
+      "published": "2026-12-07T01:46:03+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-07T12:22:18+09:00"
+}
