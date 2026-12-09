@@ -277,9 +277,141 @@
       "description": "",
       "category": "судоходство",
       "published": "2026-12-09T00:07:00+09:00"
+    },
+    {
+      "id": "meduza:2da6a88d97",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+      "title": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+      "description": "The Trump administration does not want Ukraine to win its war with Russia. The U.S. understands that if we win, Russia loses, and it doesn’t know what would come next. Trump’s team believes that letting us win this war would amount to escalation. That’s why we have always strongly supported a ceasefire: it would mean no one won. For us, preserving our country and our people is already a victory.",
+      "category": "",
+      "published": "2026-12-09T22:14:34+09:00"
+    },
+    {
+      "id": "meduza:f219a62d27",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/czech-constitutional-court-upholds-amendments-that-effectively-bar-russians-from-citizenship",
+      "title": "Czech Constitutional Court upholds amendments that effectively bar Russians from citizenship",
+      "description": "The Czech Constitutional Court rejected a complaint from a group of senators who sought to overturn amendments to the Lex Ukraine law that effectively bar Russians from obtaining Czech citizenship. The court published its ruling on its website.",
+      "category": "",
+      "published": "2026-12-09T21:53:35+09:00"
+    },
+    {
+      "id": "meduza:f9bc620371",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/one-in-four-russians-wants-to-ask-putin-when-the-war-will-end-according-to-levada-center-poll",
+      "title": "One in four Russians wants to ask Putin when the war will end, according to Levada Center poll",
+      "description": "The Levada Center polled Russians ahead of President Vladimir Putin’s annual Direct Line, asking what question they would most like to ask him.",
+      "category": "",
+      "published": "2026-12-09T21:34:45+09:00"
+    },
+    {
+      "id": "meduza:096b67771e",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/pornhub-reveals-russia-s-most-popular-category-in-2026-transgender-despite-the-kremlin-s-crackdown-on-transgender-people",
+      "title": "Pornhub reveals Russia’s most popular category in 2026: ‘Transgender’ — despite the Kremlin’s crackdown on transgender people",
+      "description": "Pornhub has published its 2026 trend report based on user search queries.",
+      "category": "",
+      "published": "2026-12-09T21:27:25+09:00"
+    },
+    {
+      "id": "meduza:956ffe20bc",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/ukraine-strikes-russia-s-taganrog-governor-reports-deaths-and-injuries",
+      "title": "Ukraine strikes Russia’s Taganrog. Governor reports deaths and injuries.",
+      "description": "Ukrainian forces attacked Taganrog, Rostov Governor Yuri Slyusar said.",
+      "category": "",
+      "published": "2026-12-09T21:00:08+09:00"
+    },
+    {
+      "id": "meduza:fc54721b47",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/09/americans-are-moving-to-putin-s-russia-in-search-of-traditional-values-here-s-how-their-lives-are-turning-out",
+      "title": "Americans are moving to Putin’s Russia in search of ‘traditional values.’ Here’s how their lives are turning out.",
+      "description": "In 2024, Russia launched a program to attract “ideological immigrants” — people dissatisfied with Western liberal ideology who share Russia’s “traditional values.” According to Russia’s Interior Ministry, in just the first 10 months the program drew applications from more than 100 Americans. How many of them actually moved is unknown. Still, the fact remains that some U.S. citizens dissatisfied wi",
+      "category": "",
+      "published": "2026-12-09T19:16:29+09:00"
+    },
+    {
+      "id": "meduza:4c11b67c11",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/ukrainian-who-set-himself-on-fire-in-central-warsaw-dies",
+      "title": "Ukrainian who set himself on fire in central Warsaw dies",
+      "description": "A 22-year-old Ukrainian citizen who set himself on fire in central Warsaw on November 25 has died in the hospital. “Yesterday [December 7] my son’s heart stopped,” his mother, Olena, told Fakt.",
+      "category": "",
+      "published": "2026-12-09T18:26:38+09:00"
+    },
+    {
+      "id": "meduza:0c54854ba9",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/fsb-says-ukrainian-intelligence-tried-to-hijack-mi-8-helicopter-from-russian-airfield",
+      "title": "FSB says Ukrainian intelligence tried to hijack Mi-8 helicopter from Russian airfield",
+      "description": "Russia’s Federal Security Service (FSB) said it had foiled an operation by the Main Intelligence Directorate (HUR) of Ukraine’s Defense Ministry to hijack an Mi-8 helicopter from an airfield in the Voronezh region.",
+      "category": "",
+      "published": "2026-12-09T18:14:37+09:00"
+    },
+    {
+      "id": "meduza:f96a9e4474",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/russian-actor-ivan-okhlobystin-says-he-wants-to-apologize-to-girl-he-told-not-to-wear-lipstick-like-a-prostitute",
+      "title": "Russian actor Ivan Okhlobystin says he wants to apologize to girl he told not to ‘wear lipstick like a prostitute’",
+      "description": "Actor Ivan Okhlobystin said he “slept poorly” and “was troubled” over the situation involving a girl named Vasilisa, who he had told not to “wear lipstick like a prostitute.” The day before, amid a wave of outrage over his remark, he had explained the criticism as the work of “call centers in Dnipro.”",
+      "category": "",
+      "published": "2026-12-09T17:48:29+09:00"
+    },
+    {
+      "id": "meduza:d13aa08e0f",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/russia-is-buying-deep-sea-robots-from-china-that-could-also-be-used-for-military-purposes-bloomberg-reports",
+      "title": "Russia is buying deep-sea robots from China that could also be used for military purposes, Bloomberg reports",
+      "description": "Russia has been buying deep-sea robots from China since 2020, and the equipment is dual-use technology that could also serve military purposes, Bloomberg reported.",
+      "category": "",
+      "published": "2026-12-09T17:35:14+09:00"
+    },
+    {
+      "id": "meduza:a5f01fce15",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/european-council-proposes-giving-ukraine-access-to-eu-s-crisis-fund",
+      "title": "European Council proposes giving Ukraine access to EU’s crisis fund",
+      "description": "European Council President António Costa is considering tapping the European Union’s 395 billion euro crisis fund to help Ukraine as part of the bloc’s next seven-year budget, Politico reported, citing European diplomats.",
+      "category": "",
+      "published": "2026-12-09T17:16:42+09:00"
+    },
+    {
+      "id": "meduza:5f77be7646",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/09/russia-to-require-company-executives-to-answer-for-employees-patriotic-education",
+      "title": "Russia to require company executives to answer for employees’ patriotic education",
+      "description": "A draft law on patriotic education would require Russian company executives to take responsibility for the effort, according to the Russian business daily Vedomosti. The bill is expected to be submitted to the State Duma, the lower house of Russia’s parliament.",
+      "category": "",
+      "published": "2026-12-09T17:07:21+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-09T10:28:10+09:00"
+  "collected_at": "2026-12-09T22:34:44+09:00"
 }
