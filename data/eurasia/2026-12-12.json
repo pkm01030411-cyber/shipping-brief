@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-12",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:275f5d0785",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+      "title": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
+      "description": "Trump said he and Putin also finalized a prisoner exchange that was agreed to during previous negotiations.",
+      "category": "Latest Articles",
+      "published": "2026-12-12T02:53:04+09:00"
+    },
+    {
+      "id": "moscowtimes:3022e2ea00",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+      "title": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
+      "description": "Armenia, along with Georgia and Kazakhstan, has been a major destination for Russians who left the country after Moscow launched its full-scale invasion of Ukraine in 2022.",
+      "category": "Latest Articles",
+      "published": "2026-12-12T01:51:59+09:00"
+    },
+    {
+      "id": "moscowtimes:fdc0ec2371",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
+      "title": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
+      "description": "The Austrian lender was fined $60,600 for violating rules on payments to creditors from what Moscow calls “unfriendly countries.”",
+      "category": "Latest Articles",
+      "published": "2026-12-12T01:29:50+09:00"
+    },
+    {
+      "id": "moscowtimes:ddacb011c9",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+      "title": "Russia Launches Military Satellites From Northern Spaceport",
+      "description": "The launch follows reports that Western intelligence agencies believe Moscow is preparing to place a nuclear-armed satellite into orbit before the end of the year.",
+      "category": "Latest Articles",
+      "published": "2026-12-12T00:11:37+09:00"
+    },
+    {
+      "id": "meduza:0eb420dfdd",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/12/russian-law-limits-central-bank-chief-elvira-nabiullina-to-three-terms-but-putin-has-already-promised-to-back-her-for-a-fourth-a-new-documentary-premiering-on-meduza-tells-her-story",
+      "title": "Russian law limits central bank chief Elvira Nabiullina to three terms, but Putin has already promised to back her for a fourth. A new documentary premiering on Meduza tells her story.",
+      "description": "Despite widespread predictions to the contrary, Russia’s economy has not collapsed, even though the country launched a full-scale war against Ukraine and was hit with punishing sanctions. Much of the credit goes to Elvira Nabiullina, Russia’s central bank governor, and her team. In early March 2022, Bloomberg reported that Nabiullina had wanted to resign after the invasion began but that Vladimir ",
+      "category": "",
+      "published": "2026-12-12T08:03:23+09:00"
+    },
+    {
+      "id": "meduza:a343d32e1e",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/12/russia-freezes-assets-of-exiled-pop-star-monetochka-and-film-critic-anton-dolin",
+      "title": "Russia freezes assets of exiled pop star Monetochka and film critic Anton Dolin",
+      "description": "Russia’s Justice Ministry has added 10 names to its registry of people who have left the country and are subject to “temporary restrictions.” The 10 are:",
+      "category": "",
+      "published": "2026-12-12T07:48:06+09:00"
+    },
+    {
+      "id": "meduza:369ddde495",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/12/russian-born-tennis-player-anastasia-potapova-who-now-represents-austria-agrees-to-austrian-federation-s-demand-not-to-play-in-russia-or-belarus-until-the-war-ends",
+      "title": "Russian-born tennis player Anastasia Potapova, who now represents Austria, agrees to Austrian federation’s demand not to play in Russia or Belarus until the war ends",
+      "description": "Tennis player Anastasia Potapova, who previously represented Russia and now represents Austria, will not play in tournaments in Russia or Belarus until the war between Russia and Ukraine ends.",
+      "category": "",
+      "published": "2026-12-12T07:45:33+09:00"
+    },
+    {
+      "id": "meduza:077d9f1a09",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
+      "title": "Lenkom president Mark Varshaver, 79, steps down, citing his health, after one of the theater’s own executives reportedly accused him of fraud",
+      "description": "Mark Varshaver, the president of Moscow’s Lenkom Mark Zakharov Theater, has stepped down, the newspaper Kommersant and the state news agency TASS reported, citing sources.",
+      "category": "",
+      "published": "2026-12-12T07:40:39+09:00"
+    },
+    {
+      "id": "meduza:a030a267b3",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/11/president-putin-opened-russia-s-military-firefighting-units-to-conscripts-on-november-30-now-senators-in-the-upper-house-want-those-units-used-for-territorial-defense-kommersant-reports",
+      "title": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
+      "description": "A group of senators has introduced a bill in the State Duma that would allow military units of the Emergencies Ministry’s State Fire Service to be assigned “certain defense tasks.”",
+      "category": "",
+      "published": "2026-12-12T05:59:17+09:00"
+    },
+    {
+      "id": "meduza:63b974bd0d",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
+      "title": "Denmark wanted tougher limits on visas for Russian tourists, Euronews reports, but the EU’s new sanctions package bans only Russian soldiers for now",
+      "description": "Ambassadors from European Union countries have agreed on the 22nd package of sanctions against Russia. It includes restrictions on energy and cryptocurrency platforms, curbs on Russian athletes, and a ban on Russian military personnel entering Europe.",
+      "category": "",
+      "published": "2026-12-12T04:54:53+09:00"
+    },
+    {
+      "id": "meduza:74c16374f7",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat",
+      "title": "Kherson’s governor urges families with children to leave after Russian attacks damage the city’s main source of heat",
+      "description": "Kherson’s combined heat and power plant, damaged in Russian attacks, will be unable to supply heat to residents this winter, said Oleksandr Prokudin, the head of the Kherson Regional Military Administration.",
+      "category": "",
+      "published": "2026-12-12T04:23:48+09:00"
+    },
+    {
+      "id": "meduza:93064a825e",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/11/kremlin-says-u-s-will-release-mikhail-akinchenko-a-correspondent-for-russia-s-state-controlled-channel-one-held-in-immigration-detention-since-december-2",
+      "title": "Kremlin says U.S. will release Mikhail Akinchenko, a correspondent for Russia’s state-controlled Channel One, held in immigration detention since December 2",
+      "description": "Donald Trump told Vladimir Putin that he had decided to release Mikhail Akinchenko, a correspondent for the Russian state broadcaster Channel One, reporters in the Kremlin press pool said after the two leaders spoke.",
+      "category": "",
+      "published": "2026-12-12T03:39:04+09:00"
+    },
+    {
+      "id": "meduza:06ad10a74c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin",
+      "title": "U.S. President Donald Trump announces holiday ceasefires in Ukraine after a call with Russian President Vladimir Putin",
+      "description": "Donald Trump said he had reached an agreement with Vladimir Putin on ceasefires for New Year’s and Orthodox Christmas.",
+      "category": "",
+      "published": "2026-12-12T03:30:29+09:00"
+    },
+    {
+      "id": "meduza:eedc4a975a",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general",
+      "title": "Car explosion in Kyiv kills four Ukrainian servicemen, including a general. Among those killed was General Serhiy Sirchenko. Russia opened a criminal case against him back in 2022 over the alleged shelling of civilian infrastructure in the self-proclaimed Donetsk and Luhansk people’s republics.",
+      "description": "An explosion on Velyka Zhytomyrska Street in central Kyiv on the afternoon of December 11 set two cars on fire and killed four people. Kyiv Mayor Vitali Klitschko said the blast was not connected to Russian strikes on the city.",
+      "category": "",
+      "published": "2026-12-12T02:07:49+09:00"
+    },
+    {
+      "id": "meduza:d5b21c6aa7",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/11/we-heard-three-explosions-the-siren-only-went-off-later-residents-of-russia-s-taganrog-describe-the-ukrainian-strike-that-killed-16-people-and-injured-more-than-100",
+      "title": "‘We heard three explosions — the siren only went off later’: Residents of Russia’s Taganrog describe the Ukrainian strike that killed 16 people and injured more than 100",
+      "description": "On the afternoon of December 9, Taganrog came under one of the largest attacks by Ukraine’s armed forces on Russian territory. The targets of the strike were the city’s defense enterprises: the Beriev aircraft plant and Atlant Aero, which produces drones. According to authorities, the attack killed 16 people and injured 101. Authorities in the Rostov region declared December 11 a day of mourning (",
+      "category": "",
+      "published": "2026-12-12T01:47:38+09:00"
+    },
+    {
+      "id": "meduza:f250503901",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/11/russia-s-comedians-are-being-canceled-over-old-jokes-about-sexual-violence-now-they-re-accused-of-sabotaging-putin-s-demographic-policy-here-s-what-happened",
+      "title": "Russia’s comedians are being canceled over old jokes about sexual violence. Now they’re accused of ‘sabotaging Putin’s demographic policy.’ Here’s what happened.",
+      "description": "Social media users have been discussing jokes made by Russian bloggers and comedians since early December. Several people have become the focus of the discussion: Eldar Dzharakhov, Amiran Sardarov, Guram Amaryan, Danila Poperechny, Anton Shastun, and others. The trigger was stories they told on comedy shows over the years about women, violence, and pedophilia.",
+      "category": "",
+      "published": "2026-12-12T00:33:45+09:00"
+    },
+    {
+      "id": "timesca:c7294f6499",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/gukesh-advises-new-chess-champion-sindarov-dont-carry-the-crown/",
+      "title": "Gukesh Advises New Chess Champion Sindarov: “Don’t carry the crown”",
+      "description": "Gukesh Dommaraju said Javokhir Sindarov, who dethroned him as world classical chess champion, is practically “invincible” and doesn’t need any",
+      "category": "Home",
+      "published": "2026-12-12T08:10:15+09:00"
+    },
+    {
+      "id": "portnews:d499e7433c",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400839/",
+      "title": "ВНИРО провело 177 донных тралений в Беренговом море на судне «Дмитрий Песков»",
+      "description": "",
+      "category": "экология",
+      "published": "2026-12-12T01:00:00+09:00"
+    },
+    {
+      "id": "portnews:9e031625f8",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400837/",
+      "title": "JSW Infrastructure получила концессию на развитие индийского порта Рамаяпатнам сроком на 30 лет",
+      "description": "",
+      "category": "стивидорный бизнес",
+      "published": "2026-12-12T00:42:00+09:00"
+    },
+    {
+      "id": "portnews:8eb9dffc33",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400838/",
+      "title": "Сайт «Морстройтехнологии» занял второе место в премии «Рейтинг Рунета 2026»",
+      "description": "",
+      "category": "проектирование",
+      "published": "2026-12-12T00:24:00+09:00"
+    },
+    {
+      "id": "portnews:aaafcc51d4",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/400836/",
+      "title": "«ОБЛ-Шиппинг» получило лицензию на транспортирование радиоактивных отходов",
+      "description": "",
+      "category": "грузоперевозки",
+      "published": "2026-12-12T00:07:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-12T12:43:54+09:00"
+}
