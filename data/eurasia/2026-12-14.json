@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-14",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "meduza:1b58f4f02f",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/russian-teacher-whose-firing-sparked-student-protest-goes-missing",
+      "title": "Russian teacher whose firing sparked student protest goes missing",
+      "description": "Danil Kosmin, a geography and history teacher at School No. 45 in Russia’s Bratsk, has been unreachable since December 6, after he was fired for refusing to switch to a new pay system.",
+      "category": "",
+      "published": "2026-12-14T22:44:39+09:00"
+    },
+    {
+      "id": "meduza:73a0555d38",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/russian-payment-network-built-to-evade-sanctions-moved-more-than-10-billion-in-tether-s-stablecoin-in-just-six-months-ft-investigation-finds",
+      "title": "Russian payment network built to evade sanctions moved more than $10 billion in Tether’s stablecoin in just six months, FT investigation finds",
+      "description": "A7, a Russian payment network created to circumvent sanctions, moved more than $10 billion through wallets it controls in the stablecoin USDT from the company Tether over six months in 2025, according to a new installment of a Financial Times investigation into the network’s activities.",
+      "category": "",
+      "published": "2026-12-14T22:24:49+09:00"
+    },
+    {
+      "id": "meduza:34b9533056",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/14/trump-hosts-g20-leaders-at-his-miami-golf-resort-putin-to-address-the-summit-remotely-zelensky-wasn-t-invited",
+      "title": "Trump hosts G20 leaders at his Miami golf resort. Putin to address the summit remotely. Zelensky wasn’t invited.",
+      "description": "The G20 opens its two-day summit in Miami on December 14, at the Trump National Doral resort and golf club, which belongs to the U.S. president.",
+      "category": "",
+      "published": "2026-12-14T21:59:26+09:00"
+    },
+    {
+      "id": "meduza:13624e41d5",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/14/conflict-intelligence-team-reveals-the-scale-of-one-of-ukraine-s-deadliest-strikes-on-russian-troops-the-2023-attack-killed-at-least-86-soldiers-as-they-waited-for-their-commander-s-speech",
+      "title": "Conflict Intelligence Team reveals the scale of one of Ukraine’s deadliest strikes on Russian troops. The 2023 attack killed at least 86 soldiers as they waited for their commander’s speech.",
+      "description": "A Ukrainian strike killed at least 86 Russian troops near the village of Zhytlivka in the Kreminna district of the Luhansk region in the summer of 2023, the investigative group Conflict Intelligence Team (CIT) has found. It is the second-deadliest single-incident loss of Russian military personnel since the war in Ukraine began.",
+      "category": "",
+      "published": "2026-12-14T21:28:09+09:00"
+    },
+    {
+      "id": "meduza:ed4a6c3897",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/14/four-russians-working-on-bangladesh-s-first-nuclear-power-plant-have-died-in-just-20-days-more-than-50-have-died-since-construction-began-in-2018",
+      "title": "Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018.",
+      "description": "The body of Alexander Volodin, a 46-year-old Russian engineer, was found in Bangladesh on the morning of December 13. He had been working on construction of the Rooppur Nuclear Power Plant in Ishwardi. His body was found in Green City, a residential complex for plant employees. The cause of death may have been a heart attack.",
+      "category": "",
+      "published": "2026-12-14T20:07:29+09:00"
+    },
+    {
+      "id": "meduza:0dc8f243ec",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/vk-shares-rise-after-russia-says-ads-on-telegram-youtube-will-be-banned",
+      "title": "VK shares rise after Russia says ads on Telegram, YouTube will be banned",
+      "description": "Shares in the VK holding company rose on the Moscow Exchange after Russia’s Federal Antimonopoly Service announced it would ban advertising on Telegram and YouTube starting January 1, 2027.",
+      "category": "",
+      "published": "2026-12-14T19:52:50+09:00"
+    },
+    {
+      "id": "meduza:64d6860ef5",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/russia-to-start-enforcing-ban-on-telegram-and-youtube-ads-january-1-antitrust-regulator-says",
+      "title": "Russia to start enforcing ban on Telegram and YouTube ads January 1, antitrust regulator says",
+      "description": "Russia’s Federal Antimonopoly Service (FAS) said it will start enforcing penalties January 1, 2027, for advertising on Telegram and YouTube.",
+      "category": "",
+      "published": "2026-12-14T19:43:37+09:00"
+    },
+    {
+      "id": "meduza:a6a6c9d512",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/russia-considers-50-gigabyte-limit-on-foreign-internet-traffic-with-extra-charges-for-exceeding-it-kommersant-reports",
+      "title": "Russia considers 50-gigabyte limit on foreign internet traffic, with extra charges for exceeding it, Kommersant reports",
+      "description": "Russia’s Digital Development Ministry is seeking the authority to cap users’ foreign internet traffic and charge an additional fee once they exceed the limit, the Russian business daily Kommersant has learned. The provision appears in a draft bill that would introduce new licensing requirements for telecom operators.",
+      "category": "",
+      "published": "2026-12-14T18:18:59+09:00"
+    },
+    {
+      "id": "meduza:90bd02be4d",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/russia-s-largest-mobile-operators-reach-deal-with-samsung-to-enable-5g-access",
+      "title": "Russia’s largest mobile operators reach deal with Samsung to enable 5G access",
+      "description": "Russia’s “Big Four” mobile carriers have reached an agreement with Samsung to enable access to fifth-generation (5G) wireless networks on its phones, the Russian business news outlet RBC reported.",
+      "category": "",
+      "published": "2026-12-14T17:50:26+09:00"
+    },
+    {
+      "id": "meduza:d1369d09a5",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/british-prime-minister-andy-burnham-accuses-russia-s-fsb-of-launching-first-ever-state-sponsored-cyberattack-on-u-k-energy-infrastructure",
+      "title": "British Prime Minister Andy Burnham accuses Russia’s FSB of launching first-ever state-sponsored cyberattack on U.K. energy infrastructure last summer",
+      "description": "A unit of Russia’s Federal Security Service (FSB) carried out a cyberattack on the United Kingdom’s energy infrastructure, British Prime Minister Andy Burnham said. It was the first such operation Moscow has conducted against London, he said.",
+      "category": "",
+      "published": "2026-12-14T17:42:55+09:00"
+    },
+    {
+      "id": "meduza:492441fe9d",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
+      "title": "British PM Burnham says he won’t leave the room during Putin’s G20 address, vows to call for ceasefire. Trump says he expects ‘respectful’ treatment of the Russian president.",
+      "description": "British Prime Minister Andy Burnham said he will not leave the hall at the G20 summit in Miami when Russian President Vladimir Putin addresses it by video link.",
+      "category": "",
+      "published": "2026-12-14T17:26:19+09:00"
+    },
+    {
+      "id": "meduza:636152ed6b",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+      "title": "Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+      "description": "Ukrainian drones attacked Russia’s Rostov region overnight on December 14. Air defense forces shot down more than 20 drones over Rostov-on-Don, Taganrog, Shakhty, Kamensk-Shakhtinsky, and five districts of the region, Rostov Governor Yuri Slyusar said.",
+      "category": "",
+      "published": "2026-12-14T17:15:46+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-14T22:57:12+09:00"
+}
