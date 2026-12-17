@@ -266,9 +266,42 @@
       "description": "",
       "category": "беспилотные технологии",
       "published": "2026-12-17T00:09:00+09:00"
+    },
+    {
+      "id": "meduza:d5b182bd8f",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/17/is-modern-russia-an-empire-two-scholars-on-the-nature-of-putin-s-regime",
+      "title": "Is modern Russia an empire? Two scholars on the nature of Putin’s regime.",
+      "description": "This fall, Ilya Budraitskis and Ilya Matveev published a book titled “Russia’s New Imperialism: Capital and Ideology” — about the nature of the current Russian regime and the trajectory it has traveled from cynical neoliberal capitalism to an imperialism driven by conservative ideology.",
+      "category": "",
+      "published": "2026-12-17T19:00:29+09:00"
+    },
+    {
+      "id": "meduza:5c4817751d",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/17/russia-reports-more-than-400-ukrainian-drones-overnight-in-the-ryazan-region-several-apartments-were-damaged",
+      "title": "Russia reports more than 400 Ukrainian drones overnight. In the Ryazan region, several apartments were damaged.",
+      "description": "A fire broke out at one of the industrial sites in Russia’s Ryazan region overnight on December 17 after a massive Ukrainian drone attack, Ryazan Governor Pavel Malkov said. The aftermath of the attack was being assessed, and Malkov did not specify what kind of enterprise it was.",
+      "category": "",
+      "published": "2026-12-17T17:37:29+09:00"
+    },
+    {
+      "id": "meduza:0d2966aa9c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/17/hungary-and-slovakia-drop-objections-to-ukraine-s-eu-accession-talks",
+      "title": "Hungary and Slovakia drop objections to Ukraine’s EU accession talks",
+      "description": "Hungary and Slovakia have dropped the objections that had blocked talks on Ukraine’s accession to the European Union, Bloomberg reported.",
+      "category": "",
+      "published": "2026-12-17T17:27:11+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-17T08:15:08+09:00"
+  "collected_at": "2026-12-17T19:28:46+09:00"
 }
