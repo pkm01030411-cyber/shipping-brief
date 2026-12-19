@@ -409,9 +409,20 @@
       "description": "",
       "category": "грузооборот",
       "published": "2026-12-19T00:10:00+09:00"
+    },
+    {
+      "id": "meduza:0f817f8a75",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/19/russia-s-cheapest-legal-vodka-goes-up-to-439-rubles-in-january-but-the-increase-is-the-smallest-in-three-years",
+      "title": "Russia’s cheapest legal vodka goes up to 439 rubles in January (but the increase is the smallest in three years)",
+      "description": "Russia’s Finance Ministry has approved new minimum retail prices for drinks with more than 28% alcohol by volume. They take effect on January 1, 2027.",
+      "category": "",
+      "published": "2026-12-19T08:33:33+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-19T07:25:51+09:00"
+  "collected_at": "2026-12-19T16:47:14+09:00"
 }
