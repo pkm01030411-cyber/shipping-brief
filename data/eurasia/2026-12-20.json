@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:b699f4a35d",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/19/at-least-9-injured-in-fire-at-moscow-restaurant-during-christmas-brunch-a812576",
+      "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",
+      "description": "The fire at the Butler restaurant near Patriarch’s Ponds reportedly started when a children’s entertainer performed a magic trick that went wrong.",
+      "category": "Latest Articles",
+      "published": "2026-12-20T01:07:27+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-20T09:51:01+09:00"
+}
