@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-22",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:83af014c4e",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/21/russian-youth-agency-launches-mobile-centers-after-moscow-raids-a812589",
+      "title": "Russian Youth Agency Launches ‘Mobile Centers’ After Moscow Raids",
+      "description": "“We understand not every young person will want to come to a youth center, so we decided to go ourselves to the places where young people gather,” Gurov said.",
+      "category": "Latest Articles",
+      "published": "2026-12-22T01:30:00+09:00"
+    },
+    {
+      "id": "moscowtimes:711e98131f",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587",
+      "title": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
+      "description": "The market was ready for the key rate to be held, but not for news of a possible key rate hike in 2027, said one analyst.",
+      "category": "Latest Articles",
+      "published": "2026-12-22T00:36:12+09:00"
+    },
+    {
+      "id": "meduza:c2cc8210cb",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/21/putin-to-decide-for-himself-which-russians-personal-data-can-be-stored-abroad",
+      "title": "Putin to decide when Russians’ personal data can be stored abroad under proposed law",
+      "description": "The Property Committee of Russia’s State Duma has approved a bill that would let the Russian president decide by decree when Russians’ personal data may be stored and processed abroad.",
+      "category": "",
+      "published": "2026-12-22T02:10:02+09:00"
+    },
+    {
+      "id": "meduza:d883468e05",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+      "title": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
+      "description": "Russian Economic Development Minister Maxim Reshetnikov said Russia hopes for an objective investigation into the explosions at the Prva Iskra explosives plant near Belgrade, Serbia.",
+      "category": "",
+      "published": "2026-12-22T01:58:30+09:00"
+    },
+    {
+      "id": "meduza:825827019c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack",
+      "title": "European officials fear Russia could attack NATO within weeks. Putin calls the warnings ‘nonsense,’ while NATO says it sees no signs of an impending attack.",
+      "description": "European countries have long feared a direct confrontation between Russia and NATO, but by late December those fears had reached a peak. One of the main threats seen in Europe is the possibility that Russia could attack NATO countries under the pretext of defending the Kaliningrad region. In early December, the Russian press published a transcript of a fake conversation between French President Em",
+      "category": "",
+      "published": "2026-12-22T01:27:48+09:00"
+    },
+    {
+      "id": "meduza:8f75ec9d49",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/21/russian-occupation-officials-in-zaporizhzhia-legalize-marriage-from-age-14-in-cases-of-pregnancy-a-russian-lawmaker-calls-it-feudal-social-media-users-call-it-legalizing-pedophilia",
+      "title": "Russian occupation officials in Zaporizhzhia legalize marriage from age 14 in cases of pregnancy. A Russian lawmaker calls it ‘feudal’; social media users call it ‘legalizing pedophilia.’",
+      "description": "Russia’s administration in the occupied part of the Zaporizhzhia region has allowed marriage with children as young as 14 in cases of pregnancy or childbirth. Yevgeny Balitsky, the region’s “governor,” signed the law, which took effect December 20.",
+      "category": "",
+      "published": "2026-12-22T00:45:52+09:00"
+    },
+    {
+      "id": "barents:0278788102",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/vitaly-orlovs-brandnew-trawler-is-sailing-along-the-norwegian-coast/464236",
+      "title": "Vitaly Orlov’s brand-new trawler is sailing along the Norwegian coast",
+      "description": "The maiden voyage of the Kapitan Geller, an 82-metre-long trawler belonging to the sanctioned company Rybprominvest, is on its way from a shipyard in St Petersburg to Murmansk.",
+      "category": "Kapitan Geller",
+      "published": "2026-12-22T01:57:06+09:00"
+    },
+    {
+      "id": "portnews:72424a9746",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401208/",
+      "title": "Команда MSC Balt победила в четвертом турнире VI Кубка Балтийского моря по мини-футболу сезона 2026–2027",
+      "description": "",
+      "category": "",
+      "published": "2026-12-22T01:00:00+09:00"
+    },
+    {
+      "id": "portnews:ec0bc69b64",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401207/",
+      "title": "РС считает атомную энергию наиболее перспективным видом альтернативного судового топлива в России",
+      "description": "",
+      "category": "экология",
+      "published": "2026-12-22T00:20:00+09:00"
+    },
+    {
+      "id": "portnews:6a9fc64d28",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401206/",
+      "title": "Россия находится в числе лидеров в области автономного судоходства",
+      "description": "",
+      "category": "",
+      "published": "2026-12-22T00:13:00+09:00"
+    },
+    {
+      "id": "portnews:b713a899c5",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401202/",
+      "title": "РС намерен расширять сотрудничество с Индией и Египтом",
+      "description": "",
+      "category": "судостроение",
+      "published": "2026-12-22T00:02:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-22T08:48:15+09:00"
+}
