@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-24",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:b4af7a254a",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/23/sochi-ski-season-opens-to-thin-crowds-a812608",
+      "title": "Sochi Ski Season Opens to Thin Crowds",
+      "description": "One expert pointed to the aviation sector as the biggest factor, saying Sochi International Airport saw the share of flights delayed by more than four hours jump from 2-3% last year to 8% as Ukrainian drone attacks intensified this year.",
+      "category": "Latest Articles",
+      "published": "2026-12-24T01:43:04+09:00"
+    },
+    {
+      "id": "moscowtimes:17322b7d92",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/23/moscows-eiffel-tower-faces-uncertain-future-as-restoration-plan-divides-experts-a812607",
+      "title": "Moscow's ‘Eiffel Tower’ Faces Uncertain Future as Restoration Plan Divides Experts",
+      "description": "Engineer Vladimir Shukhov designed the tower on direct orders from Vladimir Lenin to communicate with Civil War fronts and remote regions and to spread propaganda across Russia and abroad.",
+      "category": "Latest Articles",
+      "published": "2026-12-24T01:17:57+09:00"
+    },
+    {
+      "id": "moscowtimes:872e48cc10",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/23/kremlin-says-europe-can-hardly-mediate-ukraine-talks-a812606",
+      "title": "Kremlin Says Europe Can ‘Hardly’ Mediate Ukraine Talks",
+      "description": "The remarks come amid Europe’s rejection of U.S. envoy Jared Kushner linking potential American security guarantees for Ukraine to a wider security framework between Europe and Russia.",
+      "category": "Latest Articles",
+      "published": "2026-12-24T00:06:27+09:00"
+    },
+    {
+      "id": "meduza:db2d514c6b",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
+      "title": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
+      "description": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
+      "category": "",
+      "published": "2026-12-24T03:14:28+09:00"
+    },
+    {
+      "id": "meduza:0ab9f13e84",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
+      "title": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
+      "description": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
+      "category": "",
+      "published": "2026-12-24T02:32:00+09:00"
+    },
+    {
+      "id": "timesca:5f74312b7b",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/tune-in-pannier-and-hillards-spotlight-on-central-asia-comes-to-the-times-of-central-asia/",
+      "title": "Pannier and Hillard’s Spotlight on Central Asia: New Episode Coming Monday",
+      "description": "As Managing Editor of The Times of Central Asia, I’m delighted that, in partnership with the Oxus Society for Central",
+      "category": "Home",
+      "published": "2026-12-24T03:38:35+09:00"
+    },
+    {
+      "id": "portnews:10a366b356",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401287/",
+      "title": "Ректор СПбГМТУ Глеб Туричин награжден орденом Почета",
+      "description": "",
+      "category": "кадры",
+      "published": "2026-12-24T01:00:00+09:00"
+    },
+    {
+      "id": "portnews:75417dae72",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401289/",
+      "title": "На слип Архангельской РЭБ флота подняли самую крупную для предприятия баржу длиной и шириной 28,6 м",
+      "description": "",
+      "category": "судоремонт",
+      "published": "2026-12-24T00:38:00+09:00"
+    },
+    {
+      "id": "portnews:2cbf3208a4",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401288/",
+      "title": "«Эко Шиппинг» выполнила 27 рейсов в Певек в навигацию 2026 года",
+      "description": "",
+      "category": "судоходство",
+      "published": "2026-12-24T00:26:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-24T10:23:41+09:00"
+}
