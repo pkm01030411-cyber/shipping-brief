@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:f667b6cc69",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+      "title": "Polish Army Says Airspace Breached by Russian Drone",
+      "description": "The army said that a search team had been sent out to look for the object, which they believed had fallen around 12 km south of Hrubieszow in southeastern Poland.",
+      "category": "Latest Articles",
+      "published": "2026-12-27T05:55:51+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-27T08:37:02+09:00"
+}
