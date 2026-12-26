@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-26",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:cdd4e7ec0a",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/25/navalnaya-thanks-britain-for-backing-navalny-allies-in-new-asylum-rules-a812619",
+      "title": "Navalnaya Thanks Britain for Backing Navalny Allies in New Asylum Rules",
+      "description": "The updated guidelines for deciding asylum cases specify that supporters and associates of the late Kremlin critic face serious risk of persecution if returned to Russia.",
+      "category": "Latest Articles",
+      "published": "2026-12-26T00:28:14+09:00"
+    },
+    {
+      "id": "portnews:c55a60b65b",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401324/",
+      "title": "Отечественных судостроителей приглашают в деловую миссию «Шанхай судостроительный» в КНР",
+      "description": "",
+      "category": "судостроение",
+      "published": "2026-12-26T01:00:00+09:00"
+    },
+    {
+      "id": "portnews:999cb66446",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401359/",
+      "title": "Росморречфлот подвел итоги цифрового развития и отраслевого образования за 2026 год",
+      "description": "",
+      "category": "судоходство",
+      "published": "2026-12-26T00:56:00+09:00"
+    },
+    {
+      "id": "portnews:bc5bb78150",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401357/",
+      "title": "Минобрнауки создает филиал СПбГМТУ в Северодвинске",
+      "description": "",
+      "category": "кадры",
+      "published": "2026-12-26T00:30:00+09:00"
+    },
+    {
+      "id": "portnews:f62953f89f",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401358/",
+      "title": "ТК «Логистика и управление цепями поставок» будет действовать на базе ООО «Транспортные системы»",
+      "description": "",
+      "category": "логистика",
+      "published": "2026-12-26T00:25:00+09:00"
+    },
+    {
+      "id": "portnews:923243a79d",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401356/",
+      "title": "«Евразия-логистика» Ильи Желнова вышла из состава владельцев Таганрогского зернового терминала",
+      "description": "",
+      "category": "стивидорный бизнес",
+      "published": "2026-12-26T00:02:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-26T10:43:04+09:00"
+}
