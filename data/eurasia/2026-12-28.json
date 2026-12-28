@@ -134,9 +134,42 @@
       "description": "",
       "category": "Massive repression",
       "published": "2026-12-28T10:39:06.267926+09:00"
+    },
+    {
+      "id": "meduza:9266a6c4b5",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/28/a-week-after-utility-failure-in-russian-arctic-town-dozens-of-apartment-buildings-still-lack-heat-and-water-authorities-offer-residents-15-000-rubles-in-compensation",
+      "title": "A week after utility failure in Russian Arctic town, dozens of apartment buildings still lack heat and water. Authorities offer residents 15,000 rubles in compensation.",
+      "description": "Krasnoyarsk Governor Mikhail Kotyukov has ordered payments of 15,000 rubles to each Dudinka resident left without water and heat after a utility disaster, the regional government said.",
+      "category": "",
+      "published": "2026-12-28T18:18:20+09:00"
+    },
+    {
+      "id": "meduza:73794e1033",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+      "title": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+      "description": "Ukrainian drones attacked several Russian regions overnight on December 28.",
+      "category": "",
+      "published": "2026-12-28T17:59:35+09:00"
+    },
+    {
+      "id": "meduza:5c5873aa1a",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/28/legendary-russian-figure-skating-coach-tatiana-tarasova-dies-at-79-a-look-back-at-her-career-in-photos",
+      "title": "Legendary Russian figure skating coach Tatiana Tarasova dies at 79. A look back at her career in photos.",
+      "description": "Tatiana Tarasova, the legendary figure skating coach who worked with numerous outstanding Soviet and Russian athletes, died on December 27 at the age of 79. Tarasova, born into the family of the equally legendary hockey coach Anatoly Tarasov, took up figure skating as a child but was forced to end her career as an athlete due to an injury at just 19. As Tarasova said, the injury turned out to be a",
+      "category": "",
+      "published": "2026-12-28T17:39:37+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-28T10:39:17+09:00"
+  "collected_at": "2026-12-28T18:40:58+09:00"
 }
