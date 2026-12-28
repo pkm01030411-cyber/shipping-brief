@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:918b88ab3d",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623",
+      "title": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "description": "Fico's last known visit to Moscow was in May this year when he discussed Slovakia's imports of Russian energy with Putin and also attended Moscow’s annual Victory Day celebrations.",
+      "category": "Latest Articles",
+      "published": "2026-12-28T00:46:49+09:00"
+    },
+    {
+      "id": "moscowtimes:d03b56f1d8",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+      "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+      "description": "“For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine’s own missile and ballistic capabilities,” Zelensky said.",
+      "category": "Latest Articles",
+      "published": "2026-12-28T00:26:12+09:00"
+    },
+    {
+      "id": "barents:829aefd2e4",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/russian-tremble-ahead-of-eu-ban/463161",
+      "title": "Russian tremors ahead of EU ban",
+      "description": "",
+      "category": "Arctic LNG",
+      "published": "2026-12-28T10:39:06.267850+09:00"
+    },
+    {
+      "id": "barents:240c92daf5",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/fuel-shortage-hits-murmansk-region-again/463125",
+      "title": "Fuel shortage hits Murmansk region again",
+      "description": "",
+      "category": "Renewed attacks",
+      "published": "2026-12-28T10:39:06.267882+09:00"
+    },
+    {
+      "id": "barents:a5bdf986f3",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/sanctioned-russian-lng-carrier-pays-visit-to-norways-arctic-port-of-vardo/463109",
+      "title": "Sanctioned Russian LNG carrier pays visit to Norway’s Arctic port of Vardø",
+      "description": "",
+      "category": "Controversial crew change",
+      "published": "2026-12-28T10:39:06.267892+09:00"
+    },
+    {
+      "id": "barents:d4285eb539",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/after-crossing-arctic-route-from-china-two-heavy-lift-carriers-get-stuck-near-norwegian-air-base/461490",
+      "title": "After crossing Arctic route from China, two heavy lift carriers get stuck near Norwegian air base",
+      "description": "",
+      "category": "Stormy weather",
+      "published": "2026-12-28T10:39:06.267898+09:00"
+    },
+    {
+      "id": "barents:1ee3725946",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/climate-crisis/marine-researchers-critical-of-plans-for-worlds-northernmost-oil-field/461468",
+      "title": "Marine researchers critical of plans for world’s northernmost oil field",
+      "description": "",
+      "category": "Wisting project",
+      "published": "2026-12-28T10:39:06.267903+09:00"
+    },
+    {
+      "id": "barents:f0fa274e3d",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/trumps-new-envoy-to-norway-travelled-straight-from-the-royal-palace-to-the-russian-border/461401",
+      "title": "Trump’s new envoy to Norway travelled straight from the Royal Palace to the Russian border",
+      "description": "",
+      "category": "Kirkenes",
+      "published": "2026-12-28T10:39:06.267908+09:00"
+    },
+    {
+      "id": "barents:558070b20b",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/security/nasams-sensors-to-be-deployed-along-norways-border-with-russia/461203",
+      "title": "NASAMS sensors to be deployed along Norway’s border with Russia",
+      "description": "",
+      "category": "Drone threat",
+      "published": "2026-12-28T10:39:06.267912+09:00"
+    },
+    {
+      "id": "barents:86fd5f8d80",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/european-diplomats-stand-in-remembrance-as-political-repression-deepens-in-russia/461044",
+      "title": "European diplomats stand in remembrance as political repression deepens in Russia",
+      "description": "",
+      "category": "Solovetsky stone",
+      "published": "2026-12-28T10:39:06.267917+09:00"
+    },
+    {
+      "id": "barents:31cddfbb4f",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/man-who-trained-child-soldiers-in-nikel-was-killed-in-war/460972",
+      "title": "Man who trained child soldiers in Nikel was killed in war",
+      "description": "",
+      "category": "Border town",
+      "published": "2026-12-28T10:39:06.267921+09:00"
+    },
+    {
+      "id": "barents:efd4310369",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/democracy-and-media/we-have-been-killed-novaya-gazeta-announces-closure/460935",
+      "title": "\"We have been killed.\" Novaya Gazeta announces closure",
+      "description": "",
+      "category": "Massive repression",
+      "published": "2026-12-28T10:39:06.267926+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-28T10:39:17+09:00"
+}
