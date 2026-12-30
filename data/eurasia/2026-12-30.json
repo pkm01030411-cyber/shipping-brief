@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-30",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "moscowtimes:b70012e64d",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
+      "title": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
+      "description": "The president conveyed Russia’s “principled assessment” that the U.S. attack on Cuba this week represented a violation of international law.",
+      "category": "Latest Articles",
+      "published": "2026-12-30T00:53:32+09:00"
+    },
+    {
+      "id": "moscowtimes:142649522a",
+      "source": "moscowtimes",
+      "source_name": "The Moscow Times",
+      "stance": "독립 언론 · 암스테르담",
+      "url": "https://www.themoscowtimes.com/2026/12/29/heating-begins-returning-to-arctic-town-after-major-utilities-outage-a812636",
+      "title": "Heating Begins Returning to Arctic Town After Major Utilities Outage",
+      "description": "Nearly the entire town of Dudinka was left without basic utilities in subzero temperatures following the infrastructure breakdown on Dec. 22.",
+      "category": "Latest Articles",
+      "published": "2026-12-30T00:33:46+09:00"
+    },
+    {
+      "id": "meduza:1efe6887a9",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/30/yandex-sets-record-for-giving-user-data-to-russian-authorities-news-outlet-verstka-reports",
+      "title": "Tech company Yandex sets a new record for surrendering user data to Russian authorities",
+      "description": "The Russian tech company Yandex complied with a record number of government requests for users’ personal data in the first half of 2026.",
+      "category": "",
+      "published": "2026-12-30T06:37:58+09:00"
+    },
+    {
+      "id": "meduza:e072a2b668",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year",
+      "title": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year",
+      "description": "The Russian government has raised import duties on coffee, seafood, and confectionery from “unfriendly countries.” The order was published on Russia’s official legal information website.",
+      "category": "",
+      "published": "2026-12-30T06:11:07+09:00"
+    },
+    {
+      "id": "meduza:a2aac1a4bc",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/29/kyiv-residents-tell-meduza-how-russia-s-bridge-strikes-upended-their-lives-and-daily-commutes",
+      "title": "Kyiv residents tell Meduza how Russia’s bridge strikes upended their lives and daily commutes",
+      "description": "In the fall of 2026, the Russian army began deliberately targeting bridges across the Dnipro River. The strikes have upended Kyiv residents’ usual routes and made it harder to get around the city. A trip across the river that used to take an hour can now take two. Normal service has been disrupted on two of Kyiv’s three metro lines. Traffic on the Podilsko-Voskresenskyi Bridge is restricted, and t",
+      "category": "",
+      "published": "2026-12-30T05:51:00+09:00"
+    },
+    {
+      "id": "meduza:1d01888bd2",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/mining-giant-nornickel-to-run-utilities-in-russia-s-freezing-arctic-city-of-dudinka-while-some-local-children-will-be-flown-to-sochi-for-the-holidays",
+      "title": "Mining giant Nornickel to run utilities in Russia’s freezing Arctic city of Dudinka, while some local children will be flown to Sochi for the holidays",
+      "description": "Nornickel will take over running the municipal utilities in Dudinka, where crews have been working since December 22 to restore service after a major breakdown, Krasnoyarsk Krai Gov. Mikhail Kotyukov said.",
+      "category": "",
+      "published": "2026-12-30T05:09:10+09:00"
+    },
+    {
+      "id": "meduza:631557e2fe",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/zelensky-tells-the-telegraph-he-wants-to-take-his-family-to-the-beach-when-russia-s-war-on-ukraine-ends",
+      "title": "Zelensky tells The Telegraph he wants to take his family to the beach when Russia’s war on Ukraine ends",
+      "description": "Ukrainian President Volodymyr Zelensky spoke with the British newspaper The Telegraph, which ranked him third on its 2026 list of world leaders. The paper will name the rest of its top three in the coming days.",
+      "category": "",
+      "published": "2026-12-30T05:00:26+09:00"
+    },
+    {
+      "id": "meduza:856fb2c2a3",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/29/ukraine-has-sent-special-forces-to-africa-and-the-middle-east-since-2023-to-weaken-russia-beyond-the-front-lines-the-new-york-times-reports",
+      "title": "Ukraine has sent special forces to Africa and the Middle East since 2023 to weaken Russia beyond the front lines, The New York Times reports",
+      "description": "Since 2023, Ukraine has been sending special forces teams to countries in Africa and the Middle East to weaken Russia outside the main theater of war, The New York Times reported, citing sources.",
+      "category": "",
+      "published": "2026-12-30T04:51:57+09:00"
+    },
+    {
+      "id": "meduza:2f314b8222",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/29/putin-began-2026-with-an-advancing-army-a-rapport-with-trump-and-80-approval-he-s-ending-it-with-a-slowing-offensive-a-fuel-crisis-and-threats-of-war-with-nato",
+      "title": "Putin began 2026 with an advancing army, a rapport with Trump, and 80% approval. He’s ending it with a slowing offensive, a fuel crisis, and threats of war with NATO.",
+      "description": "The Alaska talks, which Russia managed to arrange despite its isolation, are a major diplomatic victory for Putin and the latest sign of his special relationship with Trump. Putin’s approval rating stands at 80%, according to the Public Opinion Foundation, a Russian pollster. Russians, including members of the country’s elite, are hoping for an end to the war and a “little backroom deal” — a peace",
+      "category": "",
+      "published": "2026-12-30T04:46:57+09:00"
+    },
+    {
+      "id": "meduza:ef5aabba0d",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/hackers-begin-leaking-data-from-french-law-firm-that-defended-telegram-founder-pavel-durov-and-former-president-nicolas-sarkozy",
+      "title": "Hackers begin leaking data from French law firm that defended Telegram founder Pavel Durov and former President Nicolas Sarkozy",
+      "description": "The hacking group Anubis has begun publishing a database stolen from the French law firm Darrois Villey Maillot Brochier, SecurityLab reported.",
+      "category": "",
+      "published": "2026-12-30T04:26:03+09:00"
+    },
+    {
+      "id": "meduza:6ab4173c00",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/cards/a-moscow-restaurant-executive-died-from-a-rare-reaction-to-anesthesia-after-a-facelift-there-s-a-drug-that-can-treat-it-but-not-every-russian-clinic-keeps-it-in-stock",
+      "title": "A Moscow restaurant executive died from a rare reaction to anesthesia after a facelift. There’s a drug that can treat it, but not every Russian clinic keeps it in stock.",
+      "description": "Alexander Kroitor, the director of marketing and project development for the restaurant groups Family Garden and Novikov Group, died in late December 2026. He was 43. He had gone to a clinic specializing in plastic surgery and cosmetic treatments for a facelift and blepharoplasty (eyelid surgery). His death was caused by malignant hyperthermia, an adverse reaction to drugs used for general anesthe",
+      "category": "",
+      "published": "2026-12-30T04:18:06+09:00"
+    },
+    {
+      "id": "meduza:18b938489a",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/power-outage-hits-russian-arctic-city-where-many-homes-still-lack-heat-and-water-a-week-after-a-major-utility-breakdown",
+      "title": "Power outage hits Russian Arctic city where many homes still lack heat and water a week after a major utility breakdown",
+      "description": "The power went out in Dudinka, a city above the Arctic Circle in Russia’s Krasnoyarsk Krai, on the evening of December 29, residents said in local group chats. The news outlet Verstka spotted the messages.",
+      "category": "",
+      "published": "2026-12-30T03:59:45+09:00"
+    },
+    {
+      "id": "meduza:3ca58a2c14",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/russia-s-top-general-valery-gerasimov-married-his-former-mistress-a-month-after-journalists-learned-that-she-d-landed-a-job-at-the-defense-ministry-investigative-outlet-agentstvo-reports",
+      "title": "Russia’s top general, Valery Gerasimov, married his former mistress a month after journalists learned that she’d landed a job at the Defense Ministry, investigative outlet Agentstvo reports",
+      "description": "Valery Gerasimov, the chief of Russia’s General Staff, has married his former mistress, Elena Selifanova, the news outlet Agentstvo reported. The marriage came a month after media outlets reported that she had gotten a job at the Defense Ministry.",
+      "category": "",
+      "published": "2026-12-30T03:28:24+09:00"
+    },
+    {
+      "id": "meduza:9b9eb47c90",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/russia-overshoots-its-2026-budget-by-4-5-trillion-rubles-amid-massive-spending-on-the-war-in-ukraine",
+      "title": "Russia overshoots its 2026 budget by 4.5 trillion rubles amid massive spending on the war in Ukraine",
+      "description": "Russia’s 2026 budget spending exceeded planned levels by 4.5 trillion rubles, Finance Minister Anton Siluanov said.",
+      "category": "",
+      "published": "2026-12-30T02:04:21+09:00"
+    },
+    {
+      "id": "meduza:42f2274c36",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/russian-urals-crude-is-selling-at-its-steepest-discount-since-2022-more-than-40-a-barrel-below-benchmark-oil-prices",
+      "title": "Russian Urals crude is selling at its steepest discount since 2022 — more than $40 a barrel below benchmark oil prices",
+      "description": "Discounts on Russian Urals oil topped $40 a barrel compared with benchmark North Sea grades for the first time since 2022, the Russian business news outlet RBC reported, citing data from the pricing agency Argus.",
+      "category": "",
+      "published": "2026-12-30T01:52:52+09:00"
+    },
+    {
+      "id": "meduza:86f670ed65",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/russian-man-sentenced-to-three-years-in-prison-after-sitting-on-imperial-throne-at-st-petersburg-s-hermitage-museum-to-deliver-an-appeal-to-putin",
+      "title": "Russian man sentenced to three years in prison after sitting on imperial throne at St. Petersburg’s Hermitage Museum to deliver an appeal to Putin",
+      "description": "A St. Petersburg court sentenced Alexander Panfilov, an businessman from the Leningrad region, to three years in prison after he sat on the imperial throne at the Hermitage in May 2026 and read an address to Vladimir Putin aloud.",
+      "category": "",
+      "published": "2026-12-30T01:30:41+09:00"
+    },
+    {
+      "id": "meduza:dffac6fecf",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+      "title": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+      "description": "Personnel from a Russian military base in Gyumri, Armenia, attempted to abduct a Russian contract soldier who is believed to have deserted, the local branch of the Helsinki Citizens’ Assembly reported.",
+      "category": "",
+      "published": "2026-12-30T00:29:56+09:00"
+    },
+    {
+      "id": "timesca:e677a3f3f7",
+      "source": "timesca",
+      "source_name": "The Times of Central Asia",
+      "stance": "중앙아 지역 매체",
+      "url": "https://timesca.com/khodzhakuli-narliev-acclaimed-turkmen-film-director-dies-at-89/",
+      "title": "Khodzhakuli Narliev, Acclaimed Turkmen Film Director, Dies at 89",
+      "description": "Khodzhakuli Narliev, a Turkmen film director, screenwriter, cinematographer and actor whose austere but poetic style won acclaim during Soviet rule,",
+      "category": "Home",
+      "published": "2026-12-30T04:04:47+09:00"
+    },
+    {
+      "id": "portnews:2468bed95b",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401439/",
+      "title": "Тариф на бункеровку судов питьевой водой в порту Усть-Луга изменится с 1 января 2027 года",
+      "description": "",
+      "category": "судоходство",
+      "published": "2026-12-30T01:00:00+09:00"
+    },
+    {
+      "id": "portnews:b4a9109f9e",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401438/",
+      "title": "На Камчатке после вмешательства прокуратуры 69 работникам порта проиндексировали зарплату на 5,5%",
+      "description": "",
+      "category": "регулирование",
+      "published": "2026-12-30T00:38:00+09:00"
+    },
+    {
+      "id": "portnews:cc0f1067d8",
+      "source": "portnews",
+      "source_name": "PortNews",
+      "stance": "러시아 해운 업계지 · 상트페테르부르크",
+      "url": "https://portnews.ru/news/401437/",
+      "title": "ОТЭКО модернизировал учебные кабинеты в пяти школах Темрюкского района",
+      "description": "",
+      "category": "",
+      "published": "2026-12-30T00:06:00+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2026-12-30T10:18:53+09:00"
+}

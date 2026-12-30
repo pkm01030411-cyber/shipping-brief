@@ -2,6 +2,44 @@
   "date": "2026-12-29",
   "articles": [
     {
+      "id": "ksg:148831",
+      "source": "ksg",
+      "source_name": "코리아쉬핑가제트",
+      "title": "동우국제, 사랑의 성모원에 성금 전달",
+      "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148831",
+      "published": "2026-12-29T17:33:00+09:00",
+      "category": "물류",
+      "subtitle": "",
+      "author": "한상권 기자 skhan@ksg.co.kr",
+      "body": "",
+      "summary": "",
+      "why": "",
+      "insight": "",
+      "terms": [],
+      "tags": [],
+      "relevance": 0,
+      "geo": {}
+    },
+    {
+      "id": "cargonews:61669",
+      "source": "cargonews",
+      "source_name": "카고뉴스",
+      "title": "BPA, 2026년 임금‧단체협약 체결",
+      "url": "https://www.cargonews.co.kr/news/articleView.html?idxno=61669",
+      "published": "2026-12-29T15:06:07+09:00",
+      "category": "동정",
+      "subtitle": "",
+      "author": "임조은 기자",
+      "body": "",
+      "summary": "",
+      "why": "",
+      "insight": "",
+      "terms": [],
+      "tags": [],
+      "relevance": 0,
+      "geo": {}
+    },
+    {
       "id": "ksg:148817",
       "source": "ksg",
       "source_name": "코리아쉬핑가제트",
@@ -156,5 +194,5 @@
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-29T12:37:46+09:00"
+  "collected_at": "2026-12-30T10:18:22+09:00"
 }
