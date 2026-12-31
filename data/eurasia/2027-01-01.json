@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-01",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "meduza:1e95d1401c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/the-best-new-year-s-eve-is-often-the-one-you-can-t-go-back-to-meduza-s-readers-tell-their-holiday-stories",
+      "title": "The best New Year’s Eve is often the one you can’t go back to. Meduza’s readers tell their holiday stories.",
+      "description": "As 2026 drew to a close, we asked our Russian readers to recall the best New Year’s of their lives, and they sent us heartwarming, funny, crazy, and beautiful stories — not all of them about childhood. (If you didn’t grow up with it: In Russia, New Year’s is the big family holiday, with the tree, presents, and feast that many other countries save for Christmas.) As usual, we’re publishing the very",
+      "category": "",
+      "published": "2027-01-01T02:25:10+09:00"
+    },
+    {
+      "id": "meduza:184fb3822e",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+      "title": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city",
+      "description": "A New Year’s truce between Russia and Ukraine began overnight. It will last two days, from December 31 through January 1.",
+      "category": "",
+      "published": "2027-01-01T01:34:09+09:00"
+    },
+    {
+      "id": "meduza:5fb05b57c2",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports",
+      "title": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+      "description": "Ukrainian soldiers fought in Sudan alongside the Rapid Support Forces, a rebel group fighting Sudan’s Russian-backed government, The Wall Street Journal reported, citing Sudanese rebels and Ukrainian troops.",
+      "category": "",
+      "published": "2027-01-01T01:18:49+09:00"
+    },
+    {
+      "id": "meduza:cf915cce73",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/31/ukrainian-and-baltic-broadcasters-drop-vienna-philharmonic-s-new-year-s-concert-over-russian-conductor",
+      "title": "Ukrainian and Baltic broadcasters drop Vienna Philharmonic’s New Year’s concert over Russian conductor",
+      "description": "Television broadcasters in Latvia, Lithuania, and Estonia, along with Ukraine’s Suspilne, will not air the Vienna Philharmonic’s annual concert, which is traditionally broadcast live on January 1.",
+      "category": "",
+      "published": "2027-01-01T01:04:15+09:00"
+    },
+    {
+      "id": "meduza:9de092574f",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/street-artist-s-sign-for-fake-execution-agency-inspired-by-viral-meme-is-taken-down-in-russia-s-yekaterinburg",
+      "title": "Street artist’s sign for fake execution agency, inspired by viral meme, is taken down in Russia’s Yekaterinburg",
+      "description": "On his Telegram channel, Yekaterinburg street artist Mitenka PSLCh posted photos of a sign he put up near one of the city’s My Documents government service centers. The name on the sign, “Rosstrel,” plays on “Ros,” a common prefix in Russian government agency names, and “rasstrel,” the Russian word for execution by shooting. The sign is designed to look like a state agency’s nameplate. Smaller tex",
+      "category": "",
+      "published": "2027-01-01T00:53:10+09:00"
+    },
+    {
+      "id": "meduza:ab8c7601d8",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address",
+      "title": "Putin tells Russian troops ‘together we will win’ in New Year’s address",
+      "description": "Russian President Vladimir Putin delivered a New Year’s address to Russians from the Kremlin ahead of 2027. Russian television channels aired it in the country’s Far East on the afternoon of December 31, Moscow time. Residents of Kamchatka and Chukotka were the first to hear the speech.",
+      "category": "",
+      "published": "2027-01-01T00:41:13+09:00"
+    },
+    {
+      "id": "meduza:451665dd35",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/this-new-year-s-eve-social-media-users-are-recommending-a-soviet-cartoon-based-on-a-ray-bradbury-story-about-a-robot-that-keeps-serving-a-dead-human-race",
+      "title": "This New Year’s Eve, social media users are recommending a Soviet cartoon, based on a Ray Bradbury story, about a robot that keeps serving a dead human race",
+      "description": "“If you start the cartoon ‘Budet laskovy dozhd’ (‘There Will Come Soft Rains’) at exactly 11:54:17 p.m. on December 31, a robot will wish you a happy 2027 at the stroke of midnight.” Tips like this have started popping up on social media in recent days.",
+      "category": "",
+      "published": "2027-01-01T00:35:08+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2027-01-01T08:53:27+09:00"
+}
