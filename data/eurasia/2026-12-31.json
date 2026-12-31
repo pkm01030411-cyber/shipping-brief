@@ -321,9 +321,31 @@
       "description": "",
       "category": "Barentsburg, Svalbard",
       "published": "2026-12-31T07:27:01.331237+09:00"
+    },
+    {
+      "id": "meduza:c28ee12a1c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/a-year-of-russia-s-absurd-eerie-and-achingly-familiar-everyday-life-one-photo-at-a-time-artist-lisa-mogilner-s-tear-off-calendar",
+      "title": "A year of Russia’s ‘absurd, eerie, and achingly familiar’ everyday life — one photo at a time. Artist Lisa Mogilner’s tear-off calendar.",
+      "description": "Russian artist Lisa Mogilner, originally from Obninsk in the Kaluga region, now lives in Portugal. One of her recent projects is a tear-off calendar featuring photographs from Russia. Mogilner describes her calendar as “absurd, peculiar, eerie, and achingly familiar”: page after page, it cycles through photos of store signs, screenshots from online real estate classifieds platform Cian and Yandex ",
+      "category": "",
+      "published": "2026-12-31T19:10:47+09:00"
+    },
+    {
+      "id": "meduza:735d0d13c7",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+      "title": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+      "description": "After redeploying troops from the border of the Kursk and Sumy regions, Russia continues two major offensives: toward northern Donbas (the Kramatorsk–Sloviansk agglomeration) and in eastern Zaporizhzhia. The “spirit of Anchorage” implies the war will end with an exchange of territory, with Moscow getting Donbas. Russia’s military commanders are racing to wrap up their offensives in time for the ho",
+      "category": "",
+      "published": "2026-12-31T17:23:14+09:00"
     }
   ],
   "brief": {},
   "published_at": null,
-  "collected_at": "2026-12-31T07:28:02+09:00"
+  "collected_at": "2026-12-31T19:37:11+09:00"
 }
