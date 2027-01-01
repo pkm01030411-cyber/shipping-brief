@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-02",
+  "articles": [],
+  "screened": [],
+  "pending": [
+    {
+      "id": "meduza:71820db368",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
+      "title": "Russia rang in 2027 with higher taxes, costlier iPhones, a ban on Telegram ads, and a central bank that reports suspicious transfers to the tax authorities",
+      "description": "In December, nothing worried Russians more than across-the-board increases in prices and taxes, judging by both opinion polls and countless discussions on social media. That anxiety has fueled expectations of high inflation in 2027, a rush to buy certain goods, and endless lists of unpopular government decisions. Not all of these decisions will affect consumers directly, but many could put a strai",
+      "category": "",
+      "published": "2027-01-02T02:08:34+09:00"
+    },
+    {
+      "id": "meduza:bc37b946be",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2027/01/01/russians-and-ukrainians-tell-meduza-what-they-ll-do-on-the-first-day-after-the-war",
+      "title": "Russians and Ukrainians tell Meduza what they’ll do on the first day after the war",
+      "description": "The new year is always a time of high hopes. And what we hope for most is that in 2027, the war will finally end. We recently asked you, our readers, to tell us what you’ll do on the day the war ends. We received hundreds of letters, and here are some of them. If you’d like to share your thoughts too, please use the form at the end of this article.",
+      "category": "",
+      "published": "2027-01-02T01:54:31+09:00"
+    },
+    {
+      "id": "meduza:36ddc98f5c",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+      "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+      "description": "A New Year’s truce between Russia and Ukraine remains in effect. As during the Christmas truce, each side is accusing the other of numerous violations, but there have been no reports of large-scale long-range strikes.",
+      "category": "",
+      "published": "2027-01-02T01:07:02+09:00"
+    },
+    {
+      "id": "meduza:9794cc52a1",
+      "source": "meduza",
+      "source_name": "Meduza",
+      "stance": "독립 언론 · 리가",
+      "url": "https://meduza.io/en/news/2027/01/01/russian-streaming-service-kinopoisk-apologizes-for-new-year-s-eve-outage-that-cost-viewers-the-kremlin-chimes-at-midnight",
+      "title": "Russian streaming service Kinopoisk apologizes for New Year’s Eve outage that cost viewers the Kremlin chimes at midnight",
+      "description": "The Russian streaming service Kinopoisk suffered a major outage a few minutes before midnight on New Year’s Eve.",
+      "category": "",
+      "published": "2027-01-02T00:55:52+09:00"
+    },
+    {
+      "id": "barents:5d51a5a484",
+      "source": "barents",
+      "source_name": "The Barents Observer",
+      "stance": "북극 독립 언론 · 노르웨이",
+      "url": "https://www.thebarentsobserver.com/news/year-in-review-the-ten-mostread-articles-on-the-barents-observer-in-2026/464820",
+      "title": "The ten most-read articles on the Barents Observer in 2026",
+      "description": "Our small newsroom continues to provide readers around the world with news stories that reflect developments in the European Arctic and northern Russia.",
+      "category": "Year in review:",
+      "published": "2027-01-02T04:22:20+09:00"
+    }
+  ],
+  "brief": {},
+  "published_at": null,
+  "collected_at": "2027-01-02T07:11:59+09:00"
+}
